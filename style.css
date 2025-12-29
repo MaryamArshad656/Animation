@@ -1,0 +1,94 @@
+body{
+    overflow-x: hidden;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   height: 100vh;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(121, 250, 0);
+    /* transition-property: width , color;
+    transition-duration: 2s;
+    transition-timing-function: ease;
+    transition-delay: 0.2s;
+ */
+ transition: all 2s ease;
+}
+.box:hover{
+    /* transition: 2s ease-in-out;
+    background-color:deeppink ;
+    transform: translate(200px,100px);
+    transform: scale(2); */
+     background-color: darkviolet;
+    
+   transform: rotate(2turn);
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background-color: deeppink;
+    transition: all 5s ease;
+}
+.box2:hover{
+    background-color: deepskyblue;
+    
+    transform: rotate(10turn);
+}
+.box3{
+    width: 200px;
+    height: 200px;
+    background-color: lightcoral;
+    transition: all 2s ease;
+}
+.box3:hover{
+    background-color: maroon;
+    transform: rotate(2turn);
+    
+}
+.box4{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #ff6a00;
+    transform: translateX(200px);
+}
+.box4:hover{
+    
+}
+/* ///////////GRADIENT BUTTON START*/
+button{
+    padding: 1em 2em;
+    background-color: #dfdfdf;
+    border-radius: 1000px;
+    font-family: "Wendy One" , sans-serif;
+    font-size: 2rem;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: all 0.5s ease-in-out;
+}
+button::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border-radius: 1000px;
+    background-image: linear-gradient(to bottom right, #ff6a00 , #ee0979);
+    z-index: -1;
+}
+button:hover{
+    cursor: pointer;
+    color: white;
+    box-shadow: 40px 0 100px #ff6a00, -40px 0 100px #ee0979;
+    z-index: 0;
+}
+/* ///////////GRADIENT BUTTON  END*/
+
